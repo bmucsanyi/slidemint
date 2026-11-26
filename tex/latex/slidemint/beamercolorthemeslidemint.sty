@@ -238,19 +238,13 @@
 \slidemint@declarepalette{frappe}{Frappe}{dark}{}
 \slidemint@declarepalette{macchiato}{Macchiato}{dark}{}
 \slidemint@declarepalette{mocha}{Mocha}{dark}{}
-% Latte on white, with dark titles, and emphasis and rules in the strong color.
+% Latte, with the colored emphasis and the list markers in the color of the
+% titles.
 \slidemint@declarepalette{minimalist}{Latte}{light}{%
-    \colorlet{SlidemintBase}{white}%
-    \colorlet{SlidemintBlockBody}{CatLatteBlue!10!white}%
-    \colorlet{SlidemintAlertBody}{CatLatteRed!10!white}%
-    \colorlet{SlidemintExampleBody}{CatLatteMauve!10!white}%
-    \colorlet{SlidemintCodeBody}{white}%
-    \colorlet{SlidemintHeading}{SlidemintText!70!black}%
-    \colorlet{SlidemintBlockTitle}{SlidemintHeading}%
-    \colorlet{SlidemintAlertTitle}{SlidemintHeading}%
-    \colorlet{SlidemintExampleTitle}{SlidemintHeading}%
-    \colorlet{SlidemintEmphasis}{SlidemintStrong}%
-    \colorlet{SlidemintRule}{SlidemintStrong}%
+    \colorlet{SlidemintStrong}{SlidemintHeading}%
+    \colorlet{SlidemintEmphasis}{SlidemintHeading}%
+    \colorlet{SlidemintStrongEmphasis}{SlidemintHeading}%
+    \colorlet{SlidemintListMarker}{SlidemintHeading}%
 }
 
 \newcommand*{\slidemint@selectpalette}[1]{%

@@ -66,9 +66,10 @@ def loss(theta):
 ```
 
 The palettes are `latte`, `frappe`, `macchiato`, `mocha`, and `minimalist`,
-which is Latte on white with dark titles. The palette selects the Catppuccin
-Pygments style of the code and the figmint theme of the figures, and figmint
-draws the figures of a deck at a height to width ratio of 0.48.
+which is Latte with the colored emphasis and the list markers in the color of
+the titles. The palette selects the Catppuccin Pygments style of the code and
+the figmint theme of the figures, and figmint draws the figures of a deck at a
+height to width ratio of 0.48.
 
 Citations go through biblatex with biber, in author-year style with the natbib
 commands `\citep` and `\citet`, and `\printbibliography` on a reference frame.
