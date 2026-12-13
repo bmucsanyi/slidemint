@@ -1,0 +1,7 @@
+% An option the theme does not declare stops with an error.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+
+\START
+\usetheme[bogus]{slidemint}
+\END

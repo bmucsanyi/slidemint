@@ -104,10 +104,11 @@
 \newcommand*{\slidemintsetup}[1]{\SetKeys[slidemint/setup]{#1}}
 
 % figmint follows the palette and draws the figures of a deck at this ratio: a
-% figure of full width is then 218bp tall, which a frame with a title has room
-% for. The kernel runs the hook at once when figmint is already loaded.
+% figure of full width is then 191pt tall, which a frame with a title has room
+% for when the figure has no caption. The kernel runs the hook at once when
+% figmint is already loaded.
 \AddToHook{package/figmint/after}{%
-    \expandafter\figmintsettheme\expandafter{\slidemint@flavor}%
+    \expandafter\figmintsettheme\expandafter{\slidemint@figminttheme}%
     \figmintset{height to width ratio=0.48}%
 }
 

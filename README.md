@@ -6,18 +6,14 @@
 
 LuaLaTeX, `fontspec`, `unicode-math`, `biblatex` with `biber`, `minted` v3 with
 the Catppuccin Pygments styles, `tikz`, and the font families Plus Jakarta Sans,
-Roboto Condensed, and MesloLGS NF. minted runs `latexminted` from a Python
-environment that is first on `PATH`:
-
-```sh
-uv venv
-uv pip install latexminted "catppuccin[pygments]"
-export PATH="$PWD/.venv/bin:$PATH"
-```
+Roboto Condensed, and MesloLGS NF. The frame titles need the variable fonts of
+Roboto Condensed, `RobotoCondensed-VariableFont_wght.ttf` and
+`RobotoCondensed-Italic-VariableFont_wght.ttf` (because they're set at weight
+350).
 
 ## Installation
 
-From the repository root:
+From the repo root:
 
 ```sh
 l3build install
@@ -30,7 +26,7 @@ the six files into its source.
 ## Usage
 
 ```tex
-\documentclass[10pt,aspectratio=169,notheorems]{beamer}
+\documentclass[11pt,aspectratio=169,notheorems]{beamer}
 \usetheme[palette = latte]{slidemint}
 \usepackage{macromint}
 \usepackage{figmint}
@@ -66,20 +62,13 @@ def loss(theta):
 ```
 
 The palettes are `latte`, `frappe`, `macchiato`, `mocha`, and `minimalist`,
-which is Latte with the colored emphasis and the list markers in the color of
-the titles. The palette selects the Catppuccin Pygments style of the code and
-the figmint theme of the figures, and figmint draws the figures of a deck at a
-height to width ratio of 0.48.
+which is my own fork of `latte`.
 
 Citations go through biblatex with biber, in author-year style with the natbib
 commands `\citep` and `\citet`, and `\printbibliography` on a reference frame.
 `\citef{key}` sets the cited entries in the footer of the frame instead, one
-line each, in place of the footer text. `cite-highlight` names a family name to
+line each. `cite-highlight` names a family name to
 set in bold there.
-
-The fonts of a deck are in `slidemintfonts.sty`, which the theme loads and
-which figmint loads to draw the figures in the deck's fonts. An article can load
-it on its own.
 
 ## Public interface
 
@@ -102,21 +91,22 @@ it on its own.
   `SlidemintOnAccent`, `SlidemintAlert`, `SlidemintRule`,
   `SlidemintBlockTitle`, `SlidemintBlockBody`, `SlidemintAlertTitle`,
   `SlidemintAlertBody`, `SlidemintExampleTitle`, `SlidemintExampleBody`,
-  `SlidemintCodeBody`, `SlidemintRibbonBody`, and the fourteen Catppuccin hues
-  of the palette, `SlidemintRosewater` to `SlidemintLavender`.
+  `SlidemintCodeBody`, `SlidemintRibbonBody`, `SlidemintRibbonEdge`, and the
+  fourteen Catppuccin hues of the palette, `SlidemintRosewater` to
+  `SlidemintLavender`.
 - `slidemintfonts.sty`.
 
 ## Tests
 
-From the repository root:
+From the repo root:
 
 ```sh
 l3build check
 ```
 
-The tests need checkouts of `figmint`, which provides the shared test harness,
-and `macromint` next to this repository, the `.venv` above, the three font
-families, `biber`, `pdftoppm`, and `pdftotext`.
+The tests are l3build regression tests. The tests need checkouts of `figmint`
+and `macromint` next to this repo, the `.venv` above, the three font families, and
+`biber`.
 
 ## License
 

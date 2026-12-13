@@ -1,0 +1,19 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+LaTeX Font Info:    Font shape `TU/PlusJakartaSans(0)/m/n' will be
+(Font)              scaled to size 15.26978pt on input line ....
+LaTeX Font Info:    Font shape `TU/PlusJakartaSans(0)/m/n' will be
+(Font)              scaled to size 10.45024pt on input line ....
+[1
+]
+LaTeX Font Info:    Calculating math sizes for size <16> on input line ....
+[2
+]
+\tf@nav=\write...
+\tf@toc=\write...
+\tf@snm=\write...
+runsystem(latexminted cleantemp  --timestamp 20160520090000Z 13E5736CA36DE25371E8AABCDA644F56)...executed.
+(macromint-before-theme.aux)
+Package rerunfilecheck Info: File `macromint-before-theme.out' has not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+Package logreq Info: Writing requests to 'macromint-before-theme.run.xml'.

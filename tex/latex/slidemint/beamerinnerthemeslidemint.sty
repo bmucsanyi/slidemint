@@ -6,6 +6,7 @@
 
 \setminted{
     fontsize=\SlidemintCodeFont,
+    fontfamily=slidemintcode,
     breaklines,
     autogobble,
     bgcolor=SlidemintCodeBody,
@@ -88,32 +89,51 @@
     \def\@listi{\leftmargin\leftmargini\topsep0pt\partopsep0pt\parsep0pt\itemsep3pt}%
     \let\@listI\@listi%
 }
+% A ribbon spans the slide and has an edge in SlidemintRibbonEdge at the left of
+% the slide. Its content is set in a box first, so that the edge takes the full
+% height of the ribbon, and the text keeps the margin of the frame.
+\newlength{\slidemint@ribbonedge}
+\setlength{\slidemint@ribbonedge}{2.5pt}
+\newsavebox{\slidemint@ribbonbox}
 \setbeamertemplate{ribbon begin}{%
     \par\vskip\smallskipamount%
-    \noindent\begin{beamercolorbox}[wd=\paperwidth,sep=0pt,vmode,leftskip=\beamer@leftmargin,rightskip=\beamer@rightmargin]{ribbon}%
-        \vskip.70em%
-        \setbeamercolor{structure}{parent=ribbon structure}%
-        \setbeamercolor*{item}{parent=ribbon item}%
-        \setbeamercolor*{item projected}{parent=ribbon item projected}%
-        \setbeamercolor*{alerted text}{parent=ribbon alerted text}%
-        \slidemint@ribbonlistspacing%
-        \ignorespaces%
+    \noindent\begin{beamercolorbox}[wd=\paperwidth,sep=0pt,vmode]{ribbon}%
+        \setbox\slidemint@ribbonbox\vbox\bgroup
+            \hsize=\dimexpr\paperwidth-\beamer@leftmargin-\beamer@rightmargin\relax
+            \linewidth=\hsize
+            \columnwidth=\hsize
+            \vskip.70em%
+            \setbeamercolor{structure}{parent=ribbon structure}%
+            \setbeamercolor*{item}{parent=ribbon item}%
+            \setbeamercolor*{item projected}{parent=ribbon item projected}%
+            \setbeamercolor*{alerted text}{parent=ribbon alerted text}%
+            \slidemint@ribbonlistspacing%
+            \ignorespaces%
 }
 \setbeamertemplate{ribbon end}{%
-        \unskip%
-        \vskip.65em%
+            \unskip%
+            \vskip.65em%
+        \egroup
+        \hbox{%
+            {\color{SlidemintRibbonEdge}\vrule width \slidemint@ribbonedge height \ht\slidemint@ribbonbox depth \dp\slidemint@ribbonbox}%
+            \hskip\dimexpr\beamer@leftmargin-\slidemint@ribbonedge\relax
+            \box\slidemint@ribbonbox%
+        }%
     \end{beamercolorbox}%
     \vskip\smallskipamount%
 }
 
+% A section page fills the slide with SlidemintSectionBody and sets the section
+% in SlidemintSectionTitle.
 \defbeamertemplate*{section page}{slidemint}
 {
     \begin{tikzpicture}[remember picture,overlay]
+        \fill[SlidemintSectionBody] (current page.south west) rectangle (current page.north east);
         \node[anchor=center] at (current page.center) {%
             \begin{minipage}{\textwidth}%
                 \centering
                 {\usebeamerfont{title}%
-                \hypersetup{linkcolor=SlidemintHeading}\textcolor{SlidemintHeading}{\insertsection}}\par
+                \hypersetup{linkcolor=SlidemintSectionTitle}\textcolor{SlidemintSectionTitle}{\insertsection}}\par
             \end{minipage}%
         };
     \end{tikzpicture}

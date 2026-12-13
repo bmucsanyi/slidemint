@@ -1,0 +1,15 @@
+% A section page of a light palette fills the slide with the accent and sets the section in the color of
+% the background.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = latte]{slidemint}
+
+\AtBeginSection[]{\begin{frame}[plain,noframenumbering]\sectionpage\end{frame}}
+
+\begin{document}
+\START
+\loggingoutput
+
+\section{Results}
+
+\end{document}

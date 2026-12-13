@@ -1,16 +1,21 @@
+% The Latte palette on a title page and a frame with code: the colors of the
+% background, the titles, the text, and the code.
+\input{regression-test}
 \documentclass[notheorems,aspectratio=169]{beamer}
-\usetheme[palette = frappe]{slidemint}
+\usetheme[palette = latte]{slidemint}
 
-\title{Frappe Palette}
+\title{Latte Palette}
 \author{Author}
 \date{2026}
 
 \begin{document}
+\START
+\loggingoutput
 
 \maketitle
 
 \begin{frame}[fragile]
-  \frametitle{Frappe}
+  \frametitle{Latte}
   \framesubtitle{Palette smoke test}
 
   Content.

@@ -1,3 +1,6 @@
+% A deck with macromint, figmint, and code typesets without a warning: its
+% log holds nothing between the start and the end of the test.
+\input{regression-test}
 \documentclass[notheorems,aspectratio=169]{beamer}
 \usetheme[palette = latte]{slidemint}
 \usepackage{macromint}
@@ -12,6 +15,7 @@
 \date{2026}
 
 \begin{document}
+\START
 
 \maketitle
 

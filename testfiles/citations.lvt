@@ -1,3 +1,6 @@
+% Natbib-style citations print as author-year citations, and the bibliography
+% lists the cited entry.
+\input{regression-test}
 \documentclass[notheorems,aspectratio=169]{beamer}
 \usetheme[palette = latte]{slidemint}
 
@@ -7,18 +10,14 @@
   footer-left = {\textcopyright~Author, 2026}
 }
 
-\title{Citation Check}
-\author{Author}
-\date{2026}
-
 \begin{document}
-
-\maketitle
+\START
+\loggingoutput
 
 \begin{frame}
   \frametitle{Natbib-Style Citations}
-  Parenthetical citations print as author-year citations \citep{mucsanyi2026slidemint}.
-  Textual citations also work: \citet{mucsanyi2026slidemint} describe the slide theme.
+  Parenthetical \citep{mucsanyi2026slidemint} and textual
+  \citet{mucsanyi2026slidemint} citations.
 \end{frame}
 
 \begin{frame}[allowframebreaks]

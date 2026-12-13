@@ -1,0 +1,20 @@
+% What the theme hands to figmint and to the page: the figmint theme of the
+% palette, the widescreen paper, the height to width ratio of figures, and the
+% size of the caption font, at which figures are drawn.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = mocha]{slidemint}
+\usepackage{figmint}
+
+\begin{document}
+\START
+\TYPE{figmint theme: \figminttheme}
+\TYPE{paper: \the\paperwidth\space by \the\paperheight}
+\TYPE{figure height to width ratio: \figmintheighttowidthratio}
+\makeatletter
+\begingroup
+  \usebeamerfont{caption}%
+  \TYPE{caption font size: \f@size}%
+\endgroup
+\makeatother
+\END

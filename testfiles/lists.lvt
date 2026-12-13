@@ -1,0 +1,37 @@
+% Text styles, the three kinds of list, a link, and a ribbon with an alert,
+% with the edge of the ribbon at the left of the slide.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = mocha]{slidemint}
+
+\begin{document}
+\START
+\loggingoutput
+
+\begin{frame}
+  \frametitle{Text and Lists}
+
+  \begin{itemize}
+    \item \SlidemintTextbf{Strong} and \SlidemintEmph{emphasized} text.
+    \item \SlidemintTextit{Italic} text.
+  \end{itemize}
+
+  \begin{enumerate}
+    \item First.
+    \item Second.
+  \end{enumerate}
+
+  \begin{description}
+    \item[GPU] Label.
+    \item[CPU] Label with a \href{https://example.org}{link}.
+  \end{description}
+
+  \begin{ribbon}
+    \begin{itemize}
+      \item Ribbon item.
+      \item \alert{Ribbon alert}.
+    \end{itemize}
+  \end{ribbon}
+\end{frame}
+
+\end{document}

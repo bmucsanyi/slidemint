@@ -1,0 +1,27 @@
+% The three blocks, whose bodies start at the same distance below their titles
+% whether or not a title has a descender.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = mocha]{slidemint}
+
+\begin{document}
+\START
+\loggingoutput
+
+\begin{frame}
+  \frametitle{Blocks}
+
+  \begin{block}{Block}
+    Body.
+  \end{block}
+
+  \begin{alertblock}{Alert Block}
+    Body.
+  \end{alertblock}
+
+  \begin{exampleblock}{Example Block}
+    Body.
+  \end{exampleblock}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,34 @@
+% Display math with macromint, with numbers in the text face, a Python listing,
+% a plain text listing, and inline code, in the code font and the colors of the
+% palette.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = mocha]{slidemint}
+\usepackage{macromint}
+
+\begin{document}
+\START
+\loggingoutput
+
+\begin{frame}[fragile]
+  \frametitle{Math and Code}
+
+  \[
+    \set{x \in \nR^3 \suchthat \norm{x} = 1}
+    \quad
+    \gradient[\btheta]{\cL} + 123
+  \]
+
+  \begin{minted}{python}
+def loss(theta):
+    return norm(theta)
+  \end{minted}
+
+  \begin{minted}{text}
+plain text code
+  \end{minted}
+
+  Inline code uses \mintinline{bash}|rsync| inside text.
+\end{frame}
+
+\end{document}

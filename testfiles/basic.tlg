@@ -1,0 +1,24 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+LaTeX Font Info:    Font shape `TU/PlusJakartaSans(0)/m/n' will be
+(Font)              scaled to size 15.26978pt on input line ....
+LaTeX Font Info:    Font shape `TU/PlusJakartaSans(0)/m/n' will be
+(Font)              scaled to size 10.45024pt on input line ....
+[1
+]
+(basic.vrb
+\pydata@fh@0=\write...
+runsystem(latexminted config  --timestamp 20160520090000Z F17AAABC20BFE045075927934FED52D2)...executed.
+(_F17AAABC20BFE045075927934FED52D2.config.minted)
+runsystem(latexminted cleanconfig  --timestamp 20160520090000Z F17AAABC20BFE045075927934FED52D2)...executed.
+(_minted-basic/catppuccin-latte.style.minted) (_minted-basic/CB82B9C05A68DD100F2630CC7E845D54.highlight.minted))
+LaTeX Font Info:    Calculating math sizes for size <16> on input line ....
+[2
+]
+\tf@nav=\write...
+\tf@toc=\write...
+\tf@snm=\write...
+(basic.aux)
+Package rerunfilecheck Info: File `basic.out' has not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+Package logreq Info: Writing requests to 'basic.run.xml'.

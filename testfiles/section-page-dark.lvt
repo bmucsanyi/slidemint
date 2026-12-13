@@ -1,0 +1,14 @@
+% A section page of a dark palette keeps the background and sets the section in the accent.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = mocha]{slidemint}
+
+\AtBeginSection[]{\begin{frame}[plain,noframenumbering]\sectionpage\end{frame}}
+
+\begin{document}
+\START
+\loggingoutput
+
+\section{Results}
+
+\end{document}

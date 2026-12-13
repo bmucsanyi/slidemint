@@ -14,7 +14,11 @@
     BoldItalicFeatures={Weight=700},
 ]{Plus Jakarta Sans}
 
+% The code family has a fixed NFSS name, which minted's fontfamily key takes, so
+% that listings stay in it instead of switching to \ttfamily, whose MesloLGS NF
+% is scaled to the lowercase of the text.
 \newfontfamily{\slidemint@codefamily}[
+    NFSSFamily=slidemintcode,
     ItalicFont={MesloLGS NF Italic},
     BoldFont={MesloLGS NF Bold},
     BoldItalicFont={MesloLGS NF Bold Italic},
@@ -31,13 +35,57 @@
     BoldItalicFeatures={Weight=700},
 ]{Plus Jakarta Sans}
 
-\newcommand*{\SlidemintCodeFont}{\slidemint@codefamily\fontsize{9.75pt}{15pt}\selectfont}
+% Frame titles in Roboto Condensed at weight 350, halfway between the Light of
+% the text and Regular, with their bold 100 heavier, as Regular is to Light. The
+% weights come from the variable font through HarfBuzz, because the other
+% renderer gives the same axis value a different weight.
+\newfontfamily{\slidemint@frametitlefamily}[
+    Renderer=HarfBuzz,
+    UprightFeatures={RawFeature={axis={wght=350}}},
+    ItalicFont={RobotoCondensed-Italic-VariableFont_wght.ttf},
+    ItalicFeatures={RawFeature={axis={wght=350}}},
+    BoldFont={RobotoCondensed-VariableFont_wght.ttf},
+    BoldFeatures={RawFeature={axis={wght=450}}},
+    BoldItalicFont={RobotoCondensed-Italic-VariableFont_wght.ttf},
+    BoldItalicFeatures={RawFeature={axis={wght=450}}},
+    Ligatures=TeX,
+]{RobotoCondensed-VariableFont_wght.ttf}
 
-\setbeamerfont{title}{family=\slidemint@titlefamily,series=\mdseries}
+% Code at 0.975 times the size of the body text, on lines 15/9.75 times its
+% size: 9.75pt on 15pt in a 10pt deck.
+\begingroup
+    \normalsize
+    \xdef\slidemint@codesize{\fpeval{0.975 * \f@size}}
+    \xdef\slidemint@codeleading{\fpeval{15 / 9.75 * \slidemint@codesize}}
+\endgroup
+\newcommand*{\SlidemintCodeFont}{\slidemint@codefamily\fontsize{\slidemint@codesize pt}{\slidemint@codeleading pt}\selectfont}
+
+% The title, the sections on section pages, and frame titles are 16pt on 20pt
+% lines, whatever the size of the body text.
+\newcommand*{\slidemint@titlesize}{\fontsize{16pt}{20pt}\selectfont}
+
+\setbeamerfont{title}{family=\slidemint@titlefamily,series=\mdseries,size=\slidemint@titlesize}
 \setbeamerfont{subtitle}{parent=title,series=\mdseries}
 \setbeamerfont{author}{parent=subtitle,series=\mdseries}
 \setbeamerfont{institute}{parent=subtitle,series=\mdseries}
 \setbeamerfont{date}{parent=subtitle,series=\mdseries}
+
+% Frame titles take their own family, and frame subtitles stay in the text
+% family.
+\setbeamerfont{frametitle}{
+    family=\slidemint@frametitlefamily,
+    size=\slidemint@titlesize,
+}
+\setbeamerfont{framesubtitle}{family=\sffamily}
+
+% The footer, its citations, and the frame number at 0.7 times the size of the
+% body text, on lines 8/7 times their size: 7pt on 8pt in a 10pt deck.
+\begingroup
+    \normalsize
+    \xdef\slidemint@footsize{\fpeval{0.7 * \f@size}}
+    \xdef\slidemint@footleading{\fpeval{8 / 7 * \slidemint@footsize}}
+\endgroup
+\setbeamerfont{footline}{size={\fontsize{\slidemint@footsize pt}{\slidemint@footleading pt}\selectfont}}
 
 % Block environments
 \setbeamerfont{block body}{}

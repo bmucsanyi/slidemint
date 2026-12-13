@@ -1,0 +1,799 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+(code-math.vrb
+\pydata@fh@0=\write...
+runsystem(latexminted config  --timestamp 20160520090000Z 1AA7F533DEA0546B0AA03712CE643CEB)...executed.
+(_1AA7F533DEA0546B0AA03712CE643CEB.config.minted)
+runsystem(latexminted cleanconfig  --timestamp 20160520090000Z 1AA7F533DEA0546B0AA03712CE643CEB)...executed.
+(_minted-code-math/catppuccin-mocha.style.minted) (_minted-code-math/CB82B9C05A68DD100F2630CC7E845D54.highlight.minted) (_minted-code-math/F8B62242DE2894E938E85DCC5ADC4403.highlight.minted) (_minted-code-math/0772F9EEC46EB3CB8566CC90153027A7.highlight.minted))
+LaTeX Font Info:    Calculating math sizes for size <16> on input line ....
+Completed box being shipped out [1]
+\vbox(183.80481+0.0)x354.52135, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+..\kern-72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
+...\kern-72.26999
+...\hbox(0.0+0.0)x0.0, direction TLT
+....\hbox(0.0+0.0)x0.0, glue set 72.26999fil, shifted 72.26999, direction TLT
+.....\kern-72.26999
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\vbox(0.0+0.0)x0.0, glue set 73.27373fil, direction TLT
+..\kern0.0
+..\kern-72.26999
+..\kern-1.00374
+..\hbox(0.0+0.0)x0.0, glue set 44.82098fil, direction TLT
+...\kern0.0
+...\kern-43.81725
+...\kern-1.00374
+...\pdfdest name{Navigation1} xyz
+...\penalty 10000
+...\pdfdest name{page.1} xyz
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(183.80481+0.0)x354.52135, direction TLT
+..\glue -72.26999
+..\vbox(256.0748+0.0)x398.3386, shifted -43.81725, direction TLT
+...\vbox(0.0+0.0)x398.3386, direction TLT
+....\glue 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x398.3386, direction TLT
+.....\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.....\hbox(0.0+0.0)x398.3386, direction TLT
+......\vbox(0.0+0.0)x398.3386, direction TLT
+.......\hbox(0.0+0.0)x-28.45274, direction TLT
+........\glue -28.45274
+........\hbox(0.0+0.0)x0.0, direction TLT
+.........\hbox(256.0748+0.0)x455.24408, shifted 256.0748, direction TLT
+..........\hbox(256.0748+0.0)x455.24408, direction TLT
+...........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+...........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+...........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+...........\rule(256.0748+*)x455.24408
+...........\pdfcolorstack 0 pop
+...........\pdfcolorstack 0 pop
+...........\pdfcolorstack 0 pop
+........\hbox(0.0+0.0)x0.0, direction TLT
+.........\hbox(0.0+0.0)x0.0, direction TLT
+..........\hbox(0.0+0.0)x0.0, direction TLT
+...........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+...........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+...........\pdfcolorstack 0 pop
+...........\pdfcolorstack 0 pop
+.......\glue(\baselineskip) 0.0
+.......\hbox(0.0+0.0)x-56.90549, direction TLT
+........\hbox(0.0+0.0)x0.0, direction TLT
+.........\hbox(237.86276+0.0)x-28.45274, shifted 237.86276, direction TLT
+..........\hbox(237.86276+0.0)x-28.45274, direction TLT
+...........\glue -28.45274
+...........\hbox(0.0+0.0)x0.0, direction TLT
+............\vbox(237.86276+0.0)x0.0, glue set 237.86276fil, direction TLT
+.............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.............\glue 0.0 plus 1.0fil minus 1.0fil
+............\pdfcolorstack 0 pop
+...........\vbox(237.86276+0.0)x0.0, glue set 237.86276fil, direction TLT
+............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+............\pdfcolorstack 0 pop
+............\pdfcolorstack 0 pop
+............\glue 0.0 plus 1.0fil
+........\hbox(0.0+0.0)x0.0, direction TLT
+.........\hbox(237.86276+0.0)x426.79134, shifted 237.86276, direction TLT
+..........\hbox(237.86276+0.0)x426.79134, direction TLT
+...........\glue 398.3386
+...........\glue 28.45274
+...........\hbox(0.0+0.0)x0.0, direction TLT
+............\vbox(237.86276+0.0)x0.0, glue set 237.86276fil, direction TLT
+.............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.............\glue 0.0 plus 1.0fil minus 1.0fil
+............\pdfcolorstack 0 pop
+...........\vbox(237.86276+0.0)x0.0, glue set 228.86276fill, direction TLT
+............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+............\glue 0.0 plus 1.0fill
+............\hbox(0.0+0.0)x0.0, glue set - 2.84544fil, direction TLT
+.............\glue 0.0 plus 1.0fil minus 1.0fil
+.............\pdfcolorstack 0 push {0.52942 0.55882 0.74706 rg 0.52942 0.55882 0.74706 RG}
+.............\pdfcolorstack 0 pop
+.............\glue 2.84544
+............\glue 2.0
+............\glue(\baselineskip) 5.0
+............\hbox(0.0+0.0)x0.0, glue set - 2.84544fil, direction TLT
+.............\glue 0.0 plus 1.0fil minus 1.0fil
+.............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.............\pdfcolorstack 0 push {0.35295 0.36864 0.50667 rg 0.35295 0.36864 0.50667 RG}
+.............\pdfcolorstack 0 pop
+.............\pdfcolorstack 0 pop
+.............\glue 2.84544
+............\pdfcolorstack 0 pop
+............\pdfcolorstack 0 pop
+............\glue 2.0
+............\glue 0.0 plus 1.0fil
+........\hbox(0.0+0.0)x-56.90549, direction TLT
+.........\glue -28.45274
+.........\hbox(0.0+0.0)x0.0, direction TLT
+..........\vbox(0.0+0.0)x0.0, direction TLT
+...........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+...........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+...........\pdfcolorstack 0 pop
+...........\pdfcolorstack 0 pop
+.........\glue -28.45274
+........\glue 0.0 plus 1.0fil
+.......\glue(\parskip) 0.0
+.......\glue(\parskip) 0.0
+.......\glue(\baselineskip) 0.0
+.......\hbox(0.0+0.0)x398.3386, glue set 398.3386fil, direction TLT
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\hbox(0.0+0.0)x0.0, direction TLT
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 1.0fil
+........\glue(\rightskip) 0.0
+.....\pdfcolorstack 0 pop
+...\glue 0.0
+...\glue(\lineskip) 0.0
+...\vbox(233.86276+0.0)x398.3386, direction TLT
+....\write1{\def\@LN@column{1}}
+....\pdfcolorstack 0 push {0 g 0 G}
+....\write-{}
+....\pdfdest name{Doc-Start} xyz
+....\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+....\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+....\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+....\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+....\glue(\topskip) 0.0
+....\vbox(233.86276+0.0)x398.3386, glue set 38.49902fill, direction TLT
+.....\penalty 10000
+.....\vbox(0.0+0.0)x0.0, direction TLT
+.....\penalty 10000
+.....\penalty 10000
+.....\penalty 10000
+.....\vbox(0.0+0.0)x0.0, direction TLT
+.....\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.....\pdfcolorstack 0 push {0.70589 0.7451 0.99608 rg 0.70589 0.7451 0.99608 RG}
+.....\hbox(26.16556+0.0)x398.3386, glue set - 1.0, direction TLT
+......\glue 0.0 minus 28.45274
+......\hbox(26.16556+0.0)x455.24408, direction TLT
+.......\glue 0.0
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\hbox(26.16556+0.0)x0.0, glue set - 455.24408fil, direction TLT
+........\rule(26.16556+0.0)x455.24408
+........\glue 0.0 plus 1.0fil minus 1.0fil
+.......\pdfcolorstack 0 pop
+.......\hbox(26.16556+0.0)x455.24408, direction TLT
+........\kern0.0
+........\pdfcolorstack 0 push {0.70589 0.7451 0.99608 rg 0.70589 0.7451 0.99608 RG}
+........\glue 0.0
+........\hbox(26.16556+0.0)x455.24408, direction TLT
+.........\pdfcolorstack 0 push {0.70589 0.7451 0.99608 rg 0.70589 0.7451 0.99608 RG}
+.........\vbox(26.16556+0.0)x455.24408, direction TLT
+..........\glue 8.5359
+..........\glue(\parskip) 0.0
+..........\glue(\parskip) 0.0
+..........\hbox(0.0+0.0)x455.24408, glue set 438.17227fill, direction TLT
+...........\glue(\leftskip) 8.5359
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\hbox(0.0+0.0)x0.0, direction TLT
+...........\vbox(0.0+0.0)x0.0, direction TLT
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0 plus 1.0fil
+...........\glue(\rightskip) 8.5359 plus 1.0fill
+..........\glue -8.45313
+..........\glue(\parskip) 0.0
+..........\glue(\parskip) 0.0
+..........\glue(\baselineskip) 6.0
+..........\hbox(14.0+6.0)x455.24408, glue set 0.00002fill, direction TLT
+...........\glue(\leftskip) 8.5359
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\hbox(0.0+0.0)x0.0, direction TLT
+...........\vbox(14.0+6.0)x438.17226, direction TLT
+............\hbox(13.99994+6.00006)x438.17226, glue set 343.3988fil, direction TLT
+.............\localpar
+..............\localinterlinepenalty=0
+..............\localbrokenpenalty=0
+..............\localleftbox=null
+..............\localrightbox=null
+.............\hbox(0.0+0.0)x0.0, direction TLT
+.............\rule(13.99994+6.00006)x0.0
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 M
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 a
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 t
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 h
+.............\glue(\spaceskip) 3.63281 plus 1.8164 minus 1.21094
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 a
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 n
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 d
+.............\glue(\spaceskip) 3.63281 plus 1.8164 minus 1.21094
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 C
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 o
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 d
+.............\TU/RobotoCondensed-VariableFont_wght.ttf(0)/m/n/16 e
+.............\rule(13.99994+6.00006)x0.0
+.............\penalty 10000
+.............\glue(\parfillskip) 0.0 plus 1.0fil
+.............\glue(\rightskip) 0.0
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0 plus 1.0fil
+...........\glue(\rightskip) 8.5359 plus 1.0fill
+..........\glue -8.45313
+..........\glue 8.5359
+.........\pdfcolorstack 0 pop
+........\glue 0.0
+........\pdfcolorstack 0 pop
+........\kern0.0
+.......\pdfcolorstack 0 pop
+.......\glue 0.0
+......\glue 0.0 minus 28.45274
+.....\pdfcolorstack 0 pop
+.....\pdfcolorstack 0 pop
+.....\glue 2.73749
+.....\penalty 10000
+.....\glue 0.0 plus 1.0fill
+.....\penalty 10000
+.....\penalty 10000
+.....\glue 0.0
+.....\vbox(0.0+0.0)x0.0, direction TLT
+.....\glue(\parskip) 0.0
+.....\glue(\parskip) 0.0
+.....\glue(\baselineskip) 13.6
+.....\hbox(0.0+0.0)x398.3386, glue set 199.1693fil, direction TLT
+......\localpar
+.......\localinterlinepenalty=0
+.......\localbrokenpenalty=0
+.......\localleftbox=null
+.......\localrightbox=null
+......\hbox(0.0+0.0)x0.0, direction TLT
+......\penalty 10000
+......\glue(\parfillskip) 0.0 plus 1.0fil
+......\glue(\rightskip) 0.0 plus 1.0fil
+.....\penalty 10000
+.....\glue(\abovedisplayshortskip) 0.0 plus 3.0
+.....\glue(\baselineskip) 4.0987
+.....\hbox(9.50131+3.84344)x149.85582, shifted 124.2414, direction TLT
+......\hbox(0.0+0.0)x0.0, direction TLT
+......\hbox(9.50131+3.84344)x86.5677, direction TLT
+.......\hbox(9.50131+3.84344)x86.5677, direction TLT
+........\hbox(9.3075+3.8325)x6.38385, direction TLT
+.........\TU/latinmodern-math.otf(1)/m/n/10.95 󰙡
+........\TU/latinmodern-math.otf(1)/m/n/10.95 𝑥
+........\glue(\thickmuskip) 3.04161 plus 3.04161
+........\TU/latinmodern-math.otf(1)/m/n/10.95 ∈
+........\glue(\thickmuskip) 3.04161 plus 3.04161
+........\TU/latinmodern-math.otf(1)/m/n/10.95 ℝ
+........\hbox(5.52646+0.07664)x4.3384, shifted -3.97485, direction TLT
+.........\TU/RobotoCondensedLight(2)/m/n/7.665 3
+........\glue(\nonscript)
+........\glue 2.43329 plus 1.21664 minus 2.43329
+........\hbox(9.31845+3.84344)x3.0441, direction TLT
+.........\TU/latinmodern-math.otf(1)/m/n/10.95 󰜮
+........\penalty 0
+........\glue(\nonscript)
+........\glue 2.43329 plus 1.21664 minus 2.43329
+........\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(8.2125+2.7375)x14.97958, direction TLT
+.........\hbox(8.2125+2.7375)x14.97958, direction TLT
+..........\hbox(8.2125+2.7375)x4.3581, direction TLT
+...........\TU/latinmodern-math.otf(1)/m/n/10.95 ‖
+..........\TU/latinmodern-math.otf(1)/m/n/10.95 𝑥
+..........\hbox(8.2125+2.7375)x4.3581, direction TLT
+...........\TU/latinmodern-math.otf(1)/m/n/10.95 ‖
+........\glue(\thickmuskip) 3.04161 plus 3.04161
+........\TU/latinmodern-math.otf(1)/m/n/10.95 =
+........\glue(\thickmuskip) 3.04161 plus 3.04161
+........\TU/RobotoCondensedLight(2)/m/n/10.95 1
+........\hbox(9.3075+3.8325)x6.38385, direction TLT
+.........\TU/latinmodern-math.otf(1)/m/n/10.95 󰙢
+......\glue 10.95
+......\TU/latinmodern-math.otf(1)/m/n/10.95 ∇
+......\hbox(5.38083+0.06133)x5.43448, shifted 2.70465, direction TLT
+.......\TU/latinmodern-math.otf(1)/m/n/7.665 𝜽
+......\TU/latinmodern-math.otf(1)/m/n/10.95 ℒ
+......\glue(\medmuskip) 2.43329 plus 1.21664 minus 2.43329
+......\TU/latinmodern-math.otf(1)/m/n/10.95 +
+......\glue(\medmuskip) 2.43329 plus 1.21664 minus 2.43329
+......\TU/RobotoCondensedLight(2)/m/n/10.95 1
+......\TU/RobotoCondensedLight(2)/m/n/10.95 2
+......\TU/RobotoCondensedLight(2)/m/n/10.95 3
+.....\penalty 0
+.....\glue(\belowdisplayshortskip) 6.5 plus 3.5 minus 3.0
+.....\glue -10.34344 plus -3.5 minus -3.0
+.....\penalty -51
+.....\glue 3.84344
+.....\glue 6.5 plus 3.5 minus 3.0
+.....\glue(\lineskip) 0.0
+.....\hbox(0.0+0.0)x0.0, glue set - 398.3386fil, direction TLT
+......\kern0.0
+......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+......\rule(0.0+*)x398.3386
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\pdfcolorstack 0 pop
+.....\penalty 10000
+.....\glue(\baselineskip) 0.0
+.....\hbox(0.0+0.0)x0.0, glue set - 398.3386fil, direction TLT
+......\kern0.0
+......\hbox(0.0+0.0)x398.3386, glue set 398.3386fil, direction TLT
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x0.0
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\pdfcolorstack 0 pop
+.......\glue 0.0 plus 1.0fil
+.......\rule(*+*)x0.0
+......\pdfcolorstack 0 pop
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\penalty 10000
+.....\glue(\lineskip) 0.0
+.....\hbox(11.49745+5.17754)x398.3386, direction TLT
+......\hbox(11.49745+5.17754)x398.3386, direction TLT
+.......\kern0.0
+.......\hbox(11.49745+5.17754)x398.3386, direction TLT
+........\rule(11.49745+4.92754)x0.0
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x0.0
+........\pdfcolorstack 0 pop
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x0.0
+........\kern0.0
+........\pdfcolorstack 0 pop
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x8.2125
+........\pdfcolorstack 0 pop
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\hbox(11.49745+5.17754)x0.0, glue set - 381.9136fil, direction TLT
+.........\rule(11.49745+5.17754)x381.9136
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\pdfcolorstack 0 pop
+........\hbox(11.49745+5.17754)x381.9136, direction TLT
+.........\kern0.0
+.........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.........\hbox(11.49745+5.17754)x0.0, glue set - 381.9136fil, direction TLT
+..........\rule(11.49745+5.17754)x0.0
+..........\vbox(11.49745+4.92754)x381.9136, direction TLT
+...........\hbox(11.49745+4.92754)x381.9136, glue set 279.07132fil, direction TLT
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\rule(11.49745+4.92754)x0.0
+............\pdfcolorstack 0 push {0.8 0.65 0.97 rg 0.8 0.65 0.97 RG}
+............\TU/slidemintcode/m/n/10.67625 d
+............\TU/slidemintcode/m/n/10.67625 e
+............\TU/slidemintcode/m/n/10.67625 f
+............\pdfcolorstack 0 pop
+............\pdfcolorstack 0 push {0.8 0.84 0.96 rg 0.8 0.84 0.96 RG}
+............\pdfcolorstack 0 pop
+............\glue 6.42764
+............\pdfcolorstack 0 push {0.54 0.71 0.98 rg 0.54 0.71 0.98 RG}
+............\TU/slidemintcode/m/n/10.67625 l
+............\TU/slidemintcode/m/n/10.67625 o
+............\TU/slidemintcode/m/n/10.67625 s
+............\TU/slidemintcode/m/n/10.67625 s
+............\pdfcolorstack 0 pop
+............\pdfcolorstack 0 push {0.58 0.6 0.7 rg 0.58 0.6 0.7 RG}
+............\TU/slidemintcode/m/n/10.67625 (
+............\pdfcolorstack 0 pop
+............\pdfcolorstack 0 push {0.8 0.84 0.96 rg 0.8 0.84 0.96 RG}
+............\TU/slidemintcode/m/n/10.67625 t
+............\TU/slidemintcode/m/n/10.67625 h
+............\TU/slidemintcode/m/n/10.67625 e
+............\TU/slidemintcode/m/n/10.67625 t
+............\TU/slidemintcode/m/n/10.67625 a
+............\pdfcolorstack 0 pop
+............\pdfcolorstack 0 push {0.58 0.6 0.7 rg 0.58 0.6 0.7 RG}
+............\TU/slidemintcode/m/n/10.67625 )
+............\TU/slidemintcode/m/n/10.67625 :
+............\pdfcolorstack 0 pop
+............\rule(11.49745+4.92754)x0.0
+............\penalty 10000
+............\glue(\parfillskip) 0.0 plus 1.0fil
+............\glue(\rightskip) 0.0
+..........\glue 0.0 plus 1.0fil minus 1.0fil
+.........\glue 398.3386
+.........\glue -8.2125
+.........\glue 0.0
+.........\glue -8.2125
+.........\glue 0.0
+.........\pdfcolorstack 0 pop
+.........\kern0.0
+........\pdfcolorstack 0 pop
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x8.2125
+........\pdfcolorstack 0 pop
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x0.0
+........\pdfcolorstack 0 pop
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\glue -0.25
+.....\glue 0.0
+.....\glue -0.25
+.....\glue 0.0
+.....\penalty 300
+.....\glue(\lineskip) 0.0
+.....\hbox(11.49745+5.17754)x398.3386, direction TLT
+......\kern0.0
+......\hbox(11.49745+5.17754)x398.3386, direction TLT
+.......\rule(11.49745+4.92754)x0.0
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x0.0
+.......\pdfcolorstack 0 pop
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x0.0
+.......\kern0.0
+.......\pdfcolorstack 0 pop
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x8.2125
+.......\pdfcolorstack 0 pop
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\hbox(11.49745+5.17754)x0.0, glue set - 381.9136fil, direction TLT
+........\rule(11.49745+5.17754)x381.9136
+........\glue 0.0 plus 1.0fil minus 1.0fil
+.......\pdfcolorstack 0 pop
+.......\hbox(11.49745+5.17754)x381.9136, direction TLT
+........\kern0.0
+........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+........\hbox(11.49745+5.17754)x0.0, glue set - 381.9136fil, direction TLT
+.........\rule(11.49745+5.17754)x0.0
+.........\vbox(11.49745+4.92754)x381.9136, direction TLT
+..........\hbox(11.49745+4.92754)x381.9136, glue set 240.50546fil, direction TLT
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\rule(11.49745+4.92754)x0.0
+...........\glue(\spaceskip) 6.42764
+...........\glue(\spaceskip) 6.42764
+...........\glue(\spaceskip) 6.42764
+...........\glue(\spaceskip) 6.42764
+...........\pdfcolorstack 0 push {0.8 0.65 0.97 rg 0.8 0.65 0.97 RG}
+...........\TU/slidemintcode/m/n/10.67625 r
+...........\TU/slidemintcode/m/n/10.67625 e
+...........\discretionary (penalty 50)
+............< \TU/slidemintcode/m/n/10.67625 -
+...........\TU/slidemintcode/m/n/10.67625 t
+...........\TU/slidemintcode/m/n/10.67625 u
+...........\TU/slidemintcode/m/n/10.67625 r
+...........\TU/slidemintcode/m/n/10.67625 n
+...........\pdfcolorstack 0 pop
+...........\glue(\spaceskip) 6.42764
+...........\pdfcolorstack 0 push {0.8 0.84 0.96 rg 0.8 0.84 0.96 RG}
+...........\TU/slidemintcode/m/n/10.67625 n
+...........\TU/slidemintcode/m/n/10.67625 o
+...........\TU/slidemintcode/m/n/10.67625 r
+...........\TU/slidemintcode/m/n/10.67625 m
+...........\pdfcolorstack 0 pop
+...........\pdfcolorstack 0 push {0.58 0.6 0.7 rg 0.58 0.6 0.7 RG}
+...........\TU/slidemintcode/m/n/10.67625 (
+...........\pdfcolorstack 0 pop
+...........\pdfcolorstack 0 push {0.8 0.84 0.96 rg 0.8 0.84 0.96 RG}
+...........\TU/slidemintcode/m/n/10.67625 t
+...........\TU/slidemintcode/m/n/10.67625 h
+...........\TU/slidemintcode/m/n/10.67625 e
+...........\TU/slidemintcode/m/n/10.67625 t
+...........\TU/slidemintcode/m/n/10.67625 a
+...........\pdfcolorstack 0 pop
+...........\pdfcolorstack 0 push {0.58 0.6 0.7 rg 0.58 0.6 0.7 RG}
+...........\TU/slidemintcode/m/n/10.67625 )
+...........\pdfcolorstack 0 pop
+...........\rule(11.49745+4.92754)x0.0
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0 plus 1.0fil
+...........\glue(\rightskip) 0.0
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 398.3386
+........\glue -8.2125
+........\glue 0.0
+........\glue -8.2125
+........\glue 0.0
+........\pdfcolorstack 0 pop
+........\kern0.0
+.......\pdfcolorstack 0 pop
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x8.2125
+.......\pdfcolorstack 0 pop
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x0.0
+.......\pdfcolorstack 0 pop
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\penalty 10000
+.....\glue(\lineskip) 0.0
+.....\hbox(0.0+0.0)x0.0, glue set - 398.3386fil, direction TLT
+......\kern0.0
+......\hbox(0.0+0.0)x398.3386, glue set 398.3386fil, direction TLT
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x0.0
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\pdfcolorstack 0 pop
+.......\glue 0.0 plus 1.0fil
+.......\rule(*+*)x0.0
+......\pdfcolorstack 0 pop
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\penalty 10000
+.....\glue(\baselineskip) 0.0
+.....\hbox(0.0+0.0)x0.0, glue set - 398.3386fil, direction TLT
+......\kern0.0
+......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+......\rule(0.0+*)x398.3386
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\pdfcolorstack 0 pop
+.....\penalty -51
+.....\glue 3.0 plus 2.0 minus 2.5
+.....\glue -3.0 plus -2.0 minus -2.5
+.....\penalty -51
+.....\glue 3.0 plus 2.0 minus 2.5
+.....\glue(\baselineskip) 0.0
+.....\hbox(0.0+0.0)x0.0, glue set - 398.3386fil, direction TLT
+......\kern0.0
+......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+......\rule(0.0+*)x398.3386
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\pdfcolorstack 0 pop
+.....\penalty 10000
+.....\glue(\baselineskip) 0.0
+.....\hbox(0.0+0.0)x0.0, glue set - 398.3386fil, direction TLT
+......\kern0.0
+......\hbox(0.0+0.0)x398.3386, glue set 398.3386fil, direction TLT
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x0.0
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\pdfcolorstack 0 pop
+.......\glue 0.0 plus 1.0fil
+.......\rule(*+*)x0.0
+......\pdfcolorstack 0 pop
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\penalty 10000
+.....\glue(\lineskip) 0.0
+.....\hbox(11.49745+5.17754)x398.3386, direction TLT
+......\hbox(11.49745+5.17754)x398.3386, direction TLT
+.......\kern0.0
+.......\hbox(11.49745+5.17754)x398.3386, direction TLT
+........\rule(11.49745+4.92754)x0.0
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x0.0
+........\pdfcolorstack 0 pop
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x0.0
+........\kern0.0
+........\pdfcolorstack 0 pop
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x8.2125
+........\pdfcolorstack 0 pop
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\hbox(11.49745+5.17754)x0.0, glue set - 381.9136fil, direction TLT
+.........\rule(11.49745+5.17754)x381.9136
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\pdfcolorstack 0 pop
+........\hbox(11.49745+5.17754)x381.9136, direction TLT
+.........\kern0.0
+.........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.........\hbox(11.49745+5.17754)x0.0, glue set - 381.9136fil, direction TLT
+..........\rule(11.49745+5.17754)x0.0
+..........\vbox(11.49745+4.92754)x381.9136, direction TLT
+...........\hbox(11.49745+4.92754)x381.9136, glue set 285.49896fil, direction TLT
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\rule(11.49745+4.92754)x0.0
+............\TU/slidemintcode/m/n/10.67625 p
+............\TU/slidemintcode/m/n/10.67625 l
+............\TU/slidemintcode/m/n/10.67625 a
+............\TU/slidemintcode/m/n/10.67625 i
+............\TU/slidemintcode/m/n/10.67625 n
+............\glue(\spaceskip) 6.42764
+............\TU/slidemintcode/m/n/10.67625 t
+............\TU/slidemintcode/m/n/10.67625 e
+............\TU/slidemintcode/m/n/10.67625 x
+............\TU/slidemintcode/m/n/10.67625 t
+............\glue(\spaceskip) 6.42764
+............\TU/slidemintcode/m/n/10.67625 c
+............\TU/slidemintcode/m/n/10.67625 o
+............\TU/slidemintcode/m/n/10.67625 d
+............\TU/slidemintcode/m/n/10.67625 e
+............\rule(11.49745+4.92754)x0.0
+............\penalty 10000
+............\glue(\parfillskip) 0.0 plus 1.0fil
+............\glue(\rightskip) 0.0
+..........\glue 0.0 plus 1.0fil minus 1.0fil
+.........\glue 398.3386
+.........\glue -8.2125
+.........\glue 0.0
+.........\glue -8.2125
+.........\glue 0.0
+.........\pdfcolorstack 0 pop
+.........\kern0.0
+........\pdfcolorstack 0 pop
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x8.2125
+........\pdfcolorstack 0 pop
+........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+........\rule(*+*)x0.0
+........\pdfcolorstack 0 pop
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\glue -0.25
+.....\glue 0.0
+.....\penalty 10000
+.....\glue(\lineskip) 0.0
+.....\hbox(0.0+0.0)x0.0, glue set - 398.3386fil, direction TLT
+......\kern0.0
+......\hbox(0.0+0.0)x398.3386, glue set 398.3386fil, direction TLT
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\rule(*+*)x0.0
+.......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+.......\pdfcolorstack 0 pop
+.......\glue 0.0 plus 1.0fil
+.......\rule(*+*)x0.0
+......\pdfcolorstack 0 pop
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\penalty 10000
+.....\glue(\baselineskip) 0.0
+.....\hbox(0.0+0.0)x0.0, glue set - 398.3386fil, direction TLT
+......\kern0.0
+......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+......\rule(0.0+*)x398.3386
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\pdfcolorstack 0 pop
+.....\penalty -51
+.....\glue 3.0 plus 2.0 minus 2.5
+.....\glue(\parskip) 0.0
+.....\glue(\parskip) 0.0
+.....\glue(\baselineskip) 3.85167
+.....\hbox(9.74834+2.29373)x398.3386, glue set 123.34056fil, direction TLT
+......\localpar
+.......\localinterlinepenalty=0
+.......\localbrokenpenalty=0
+.......\localleftbox=null
+.......\localrightbox=null
+......\hbox(0.0+0.0)x0.0, direction TLT
+......\TU/RobotoCondensedLight(0)/m/n/10.95 I
+......\TU/RobotoCondensedLight(0)/m/n/10.95 n
+......\discretionary (penalty 50)
+.......< \TU/RobotoCondensedLight(0)/m/n/10.95 -
+......\TU/RobotoCondensedLight(0)/m/n/10.95 l
+......\TU/RobotoCondensedLight(0)/m/n/10.95 i
+......\TU/RobotoCondensedLight(0)/m/n/10.95 n
+......\TU/RobotoCondensedLight(0)/m/n/10.95 e
+......\glue(\spaceskip) 2.4528 plus 1.2264 minus 0.8176
+......\TU/RobotoCondensedLight(0)/m/n/10.95 c
+......\TU/RobotoCondensedLight(0)/m/n/10.95 o
+......\TU/RobotoCondensedLight(0)/m/n/10.95 d
+......\TU/RobotoCondensedLight(0)/m/n/10.95 e
+......\glue(\spaceskip) 2.4528 plus 1.2264 minus 0.8176
+......\TU/RobotoCondensedLight(0)/m/n/10.95 u
+......\TU/RobotoCondensedLight(0)/m/n/10.95 s
+......\TU/RobotoCondensedLight(0)/m/n/10.95 e
+......\TU/RobotoCondensedLight(0)/m/n/10.95 s
+......\glue(\spaceskip) 2.4528 plus 1.2264 minus 0.8176
+......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+......\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+......\hbox(9.74834+2.29373)x0.0, glue set - 32.13821fil, direction TLT
+.......\rule(9.74834+2.29373)x32.13821
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+......\pdfcolorstack 0 pop
+......\hbox(9.74834+2.29373)x32.13821, direction TLT
+.......\kern0.0
+.......\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.......\hbox(9.74834+2.29373)x0.0, direction TLT
+.......\TU/slidemintcode/m/n/10.67625 r
+.......\TU/slidemintcode/m/n/10.67625 s
+.......\TU/slidemintcode/m/n/10.67625 y
+.......\TU/slidemintcode/m/n/10.67625 n
+.......\TU/slidemintcode/m/n/10.67625 c
+.......\pdfcolorstack 0 pop
+.......\kern0.0
+......\pdfcolorstack 0 pop
+......\glue(\spaceskip) 2.4528 plus 1.2264 minus 0.8176
+......\TU/RobotoCondensedLight(0)/m/n/10.95 i
+......\TU/RobotoCondensedLight(0)/m/n/10.95 n
+......\discretionary (penalty 50)
+.......< \TU/RobotoCondensedLight(0)/m/n/10.95 -
+......\TU/RobotoCondensedLight(0)/m/n/10.95 s
+......\TU/RobotoCondensedLight(0)/m/n/10.95 i
+......\TU/RobotoCondensedLight(0)/m/n/10.95 d
+......\TU/RobotoCondensedLight(0)/m/n/10.95 e
+......\glue(\spaceskip) 2.4528 plus 1.2264 minus 0.8176
+......\TU/RobotoCondensedLight(0)/m/n/10.95 t
+......\TU/RobotoCondensedLight(0)/m/n/10.95 e
+......\TU/RobotoCondensedLight(0)/m/n/10.95 x
+......\TU/RobotoCondensedLight(0)/m/n/10.95 t
+......\TU/RobotoCondensedLight(0)/m/n/10.95 .
+......\penalty 10000
+......\glue(\parfillskip) 0.0 plus 1.0fil
+......\glue(\rightskip) 0.0 plus 1.0fil
+.....\glue 0.0 plus 1.5fill
+....\write1{\@writefile{nav}{\protect \headcommand {\protect \slideentry {0}{0}{1}{1/1}{}{0}}}}
+....\write1{\@writefile{nav}{\protect \headcommand {\protect \beamer@framepages {1}{1}}}}
+....\glue 0.0 plus 1.0fil
+....\glue 0.0
+...\glue(\baselineskip) 4.0
+...\hbox(18.21204+0.0)x398.3386, direction TLT
+....\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+....\hbox(18.21204+0.0)x398.3386, direction TLT
+.....\vbox(18.21204+0.0)x398.3386, direction TLT
+......\hbox(12.14136+6.07068)x398.3386, direction TLT
+.......\hbox(12.14136+6.07068)x398.3386, direction TLT
+........\glue -28.45274
+........\hbox(12.14136+6.07068)x455.24408, direction TLT
+.........\vbox(12.14136+6.07068)x455.24408, direction TLT
+..........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+..........\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+..........\hbox(12.14136+6.07068)x455.24408, direction TLT
+...........\glue 0.0
+...........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+...........\pdfcolorstack 0 push {0.11766 0.11766 0.18039 rg 0.11766 0.11766 0.18039 RG}
+...........\hbox(12.14136+6.07068)x0.0, glue set - 455.24408fil, direction TLT
+............\rule(12.14136+6.07068)x455.24408
+............\glue 0.0 plus 1.0fil minus 1.0fil
+...........\pdfcolorstack 0 pop
+...........\hbox(12.14136+6.07068)x455.24408, direction TLT
+............\kern0.0
+............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+............\glue 0.0
+............\hbox(12.14136+6.07068)x455.24408, direction TLT
+.............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+.............\vbox(12.14136+0.46756)x455.24408, direction TLT
+..............\hbox(12.14136+0.46756)x455.24408, glue set 428.00082fill, direction TLT
+...............\glue(\leftskip) 8.5359
+...............\localpar
+................\localinterlinepenalty=0
+................\localbrokenpenalty=0
+................\localleftbox=null
+................\localrightbox=null
+...............\hbox(0.0+0.0)x0.0, direction TLT
+...............\pdfcolorstack 0 push {0.80392 0.83922 0.95686 rg 0.80392 0.83922 0.95686 RG}
+...............\rule(12.14136+0.0)x0.0
+...............\glue 0.0 plus 1.0fill
+...............\TU/RobotoCondensedLight(0)/m/n/7.665 1
+...............\TU/RobotoCondensedLight(0)/m/n/7.665 /
+...............\TU/RobotoCondensedLight(0)/m/n/7.665 1
+...............\penalty 10000
+...............\glue(\parfillskip) 0.0 plus 1.0fil
+...............\glue(\rightskip) 8.5359
+.............\pdfcolorstack 0 pop
+.............\pdfcolorstack 0 pop
+............\glue 0.0
+............\pdfcolorstack 0 pop
+............\kern0.0
+...........\pdfcolorstack 0 pop
+...........\glue 0.0
+..........\pdfcolorstack 0 pop
+..........\pdfcolorstack 0 pop
+........\glue -28.45274
+.......\glue 0.0 plus 1.0fil
+.......\glue 0.0 plus 1.0fil
+......\glue(\lineskip) 0.0
+......\hbox(0.0+0.0)x0.0, direction TLT
+.....\glue 0.0 plus 1.0fil
+....\pdfcolorstack 0 pop
+.\kern0.0
+.\kern0.0
+\tf@nav=\write...
+\tf@toc=\write...
+\tf@snm=\write...
+(code-math.aux)
+Package rerunfilecheck Info: File `code-math.out' has not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+Package logreq Info: Writing requests to 'code-math.run.xml'.

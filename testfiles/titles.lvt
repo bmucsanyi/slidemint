@@ -1,0 +1,25 @@
+% The title page and a frame title: the fonts, sizes, and colors of the title,
+% the subtitle, the author, the institute, the date, the frame title, and the
+% frame subtitle.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = latte]{slidemint}
+
+\title{Title}
+\subtitle{Subtitle}
+\author{Author}
+\institute{Institute}
+\date{2026}
+
+\begin{document}
+\START
+\loggingoutput
+
+\maketitle
+
+\begin{frame}
+  \frametitle{Frame Title}
+  \framesubtitle{Frame Subtitle}
+\end{frame}
+
+\end{document}

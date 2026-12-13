@@ -1,0 +1,41 @@
+% \citef sets the cited entries in the footer in place of the footer text, one
+% line each, with the frame number still shown. The footer text returns on the
+% next frame, and an overlay shows the citation once on each of its slides.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = latte]{slidemint}
+
+\addbibresource{references.bib}
+
+\slidemintsetup{
+  footer-left = {\textcopyright~Author, 2026}
+}
+
+\begin{document}
+\START
+\loggingoutput
+
+\begin{frame}
+  \frametitle{Single Footer Citation}
+  One citation.
+  \citef{examplepaperA}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Stacked Footer Citations}
+  Two citations.
+  \citef{examplepaperA,examplepaperB}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Default Footer Returns}
+  No citation.
+\end{frame}
+
+\begin{frame}
+  \frametitle{Overlay Citation}
+  \only<1>{First overlay.}\only<2>{Second overlay.}
+  \citef{examplepaperA}
+\end{frame}
+
+\end{document}

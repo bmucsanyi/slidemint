@@ -1,16 +1,21 @@
+% The Macchiato palette on a title page and a frame with code: the colors of the
+% background, the titles, the text, and the code.
+\input{regression-test}
 \documentclass[notheorems,aspectratio=169]{beamer}
-\usetheme[palette = mocha]{slidemint}
+\usetheme[palette = macchiato]{slidemint}
 
-\title{Mocha Palette}
+\title{Macchiato Palette}
 \author{Author}
 \date{2026}
 
 \begin{document}
+\START
+\loggingoutput
 
 \maketitle
 
 \begin{frame}[fragile]
-  \frametitle{Mocha}
+  \frametitle{Macchiato}
   \framesubtitle{Palette smoke test}
 
   Content.

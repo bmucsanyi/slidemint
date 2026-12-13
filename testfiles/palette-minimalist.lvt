@@ -1,0 +1,68 @@
+% The minimalist palette: the colors of the background, the titles, the text,
+% the colored emphasis, the list markers, links, code, alerts, and the three
+% blocks. The first color of the figures is the accent, and the third is the
+% green of the example blocks.
+\input{regression-test}
+\documentclass[notheorems,aspectratio=169]{beamer}
+\usetheme[palette = minimalist]{slidemint}
+\usepackage{figmint}
+
+\title{Minimalist Palette}
+\author{Author}
+\date{2026}
+
+\begin{document}
+\START
+\makeatletter
+\convertcolorspec{named}{SlidemintAccent}{HTML}\slidemint@accenthex
+\convertcolorspec{named}{FigmintMinimalistCycleOne}{HTML}\slidemint@firsthex
+\convertcolorspec{named}{SlidemintExampleTitle}{HTML}\slidemint@examplehex
+\convertcolorspec{named}{FigmintMinimalistCycleThree}{HTML}\slidemint@thirdhex
+\ASSERTSTR{\slidemint@accenthex}{\slidemint@firsthex}
+\ASSERTSTR{\slidemint@examplehex}{\slidemint@thirdhex}
+\makeatother
+\loggingoutput
+
+\maketitle
+
+\begin{frame}[fragile,label=minimalist]
+  \frametitle{Minimalist}
+  \framesubtitle{Palette smoke test}
+
+  A \SlidemintTextbf{strong} word, an \SlidemintEmph{emphasized} word, a
+  \SlidemintEmph{\SlidemintTextbf{nested}} word, and a
+  \hyperlink{minimalist}{linked} word.
+
+  \begin{itemize}
+    \item Bullet.
+  \end{itemize}
+
+  \begin{enumerate}
+    \item Number.
+  \end{enumerate}
+
+  \begin{minted}{python}
+def loss(theta):
+    return norm(theta)
+  \end{minted}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Blocks}
+
+  An \alert{alerted} word.
+
+  \begin{block}{Block}
+    Block body.
+  \end{block}
+
+  \begin{exampleblock}{Example}
+    Example body.
+  \end{exampleblock}
+
+  \begin{alertblock}{Alert}
+    Alert body.
+  \end{alertblock}
+\end{frame}
+
+\end{document}

@@ -1,3 +1,6 @@
+% Loading macromint before the theme typesets without a warning: the log holds
+% nothing between the start and the end of the test.
+\input{regression-test}
 \documentclass[notheorems,aspectratio=169]{beamer}
 \usepackage{macromint}
 \usetheme[palette = latte]{slidemint}
@@ -7,6 +10,7 @@
 \date{2026}
 
 \begin{document}
+\START
 
 \maketitle
 
